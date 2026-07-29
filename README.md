@@ -1,6 +1,8 @@
 # rede-corporativa-alta-disponibilidade
 Laboratório de rede corporativa multi-site com MikroTik: OSPF, VLANs, DHCP, PPPoE, redundância de links e políticas de roteamento.
+
 TechCorp Network Lab - MikroTik + EVE-NG
+
 Visão Geral do Projeto
 Laboratório de infraestrutura de redes corporativas simulando uma empresa (TechCorp) com matriz e duas filiais, construído em EVE-NG utilizando roteadores MikroTik RouterOS (CHR). O projeto contempla redundância de internet, roteamento dinâmico entre sites, segmentação de rede por VLANs, provisionamento automático de IPs, autenticação de clientes via PPPoE e políticas de segurança/tráfego entre segmentos.
 Objetivo
